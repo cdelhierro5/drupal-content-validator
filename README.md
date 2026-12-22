@@ -1,7 +1,7 @@
 # Drupal Content Validator
 
 > Configurable business rule validation for Drupal 10/11. Validates nodes against custom rules before publishing and shows real-time feedback directly in the node editor.  
-> Built by [Carlos Del Hierro](https://www.carlosdelhierro.com) — Drupal Senior Developer.
+> Built by [Carlos Del Hierro](https://www.carlosdelhierro.dev) — Drupal Senior Developer.
 
 [![Drupal](https://img.shields.io/badge/Drupal-10%2F11-0678BE?style=flat-square&logo=drupal)](https://www.drupal.org)
 [![PHP](https://img.shields.io/badge/PHP-8.1+-777BB4?style=flat-square&logo=php)](https://www.php.net)
@@ -379,7 +379,7 @@ No editor-facing bypass exists. The server-side check in `hook_node_presave` run
 ## Author
 
 **Carlos Del Hierro** — Drupal Senior Developer
-🌐 [carlosdelhierro.com](https://www.carlosdelhierro.com)
+🌐 [carlosdelhierro.dev](https://www.carlosdelhierro.dev)
 💼 [LinkedIn](https://www.linkedin.com/in/carlosdelhierrodev)
 🐙 [GitHub](https://github.com/cdelhierro5)
 
