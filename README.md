@@ -1,5 +1,8 @@
 # Drupal Content Validator
 
+[![CI](https://github.com/cdelhierro5/drupal-content-validator/actions/workflows/ci.yml/badge.svg)](https://github.com/cdelhierro5/drupal-content-validator/actions/workflows/ci.yml)
+
+
 > Configurable business rule validation for Drupal 10/11. Validates nodes against custom rules before publishing and shows real-time feedback directly in the node editor.  
 > Built by [Carlos Del Hierro](https://www.carlosdelhierro.dev) — Drupal Senior Developer.
 
